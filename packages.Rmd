@@ -12,8 +12,8 @@ knitr::opts_chunk$set(echo = FALSE)
 pkgs <- c("heplots", "candisc", "mvinfluence", "genridge", "VisCollin",
           "matlib", "gellipsoid", "twoway",
           "vcdExtra", "nestedLogit", "ggmosaic2", "ggfourfold",  # "vcd",
-          "HistData", "Guerry", "Lahman", "statquotes", "CASIdata",
-          "ggCheysson", "colorize" )
+          "HistData", "Guerry", "Lahman", "statquotes", "CASIdata", "milestoneR",
+          "ggCheysson", "colorize", "ggsprings" )
 
 desc <- function(package) {
   packageDescription(package)$Description
@@ -101,7 +101,7 @@ cat(desc("gellipsoid"))
 
 ### [two way](https://github.com/friendly/twoway)
 
-[<img src='https://raw.githubusercontent.com/friendly/twoway/master/twoway-logo.png' height='120' align='left' style="padding:'20px'">](https://github.com/friendly/twoway)
+[<img src='https://raw.githubusercontent.com/friendly/twoway/master/man/figures/logo.png' height='120' align='left' style="padding:'20px'">](https://github.com/friendly/twoway)
 ```{r twoway-desc, results='asis'}
 cat(desc("twoway"))
 ```
@@ -201,6 +201,14 @@ cat(desc("CASIdata"))
 ```
 **Documentation**: [friendly.github.io/CASIdata](https://friendly.github.io/CASIdata/)
 
+### [milestoneR](https://github.com/friendly/milestoneR)
+
+[<img src='https://raw.githubusercontent.com/friendly/milestoneR/master/man/figures/logo.png' height='120' align='left' style="padding:'20px'">](https://github.com/friendly/milestoneR)
+```{r milestoneR-desc, results='asis'}
+cat(desc("milestoneR"))
+```
+**Documentation**: [friendly.github.io/milestoneR](https://friendly.github.io/milestoneR/)
+
 ## 🎨 Graphics {#GRAPHICS}
 
 ### [ggCheysson](https://github.com/friendly/ggCheysson)
@@ -219,3 +227,10 @@ cat(desc("colorize"))
 ```
 **Documentation**: [friendly.github.io/colorize](https://friendly.github.io/colorize/)
 
+### [ggsprings](https://github.com/friendly/ggsprings)
+
+[<img src='https://raw.githubusercontent.com/friendly/ggsprings/master/man/figures/logo.png' height='120' align='left' style="padding:'20px'">](https://github.com/friendly/ggsprings)
+```{r ggsprings-desc, results='asis'}
+cat(desc("ggsprings"))
+```
+**Documentation**: [friendly.github.io/ggsprings](https://friendly.github.io/ggsprings/)

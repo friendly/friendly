@@ -19,10 +19,11 @@ multivariate linear models. HE plots represent
 sums-of-squares-and-products matrices for linear hypotheses and for
 error using ellipses (in two dimensions) and ellipsoids (in three
 dimensions). It also provides other tools for analysis and graphical
-display of the models such as robust methods and homogeneity of variance
-covariance matrices. The related ‘candisc’ package provides
-visualizations in a reduced-rank canonical discriminant space when there
-are more than a few response variables. **Documentation**:
+display of the models such as robust methods, multivariate Box-Cox
+transformations, and homogeneity of variance covariance matrices. The
+related ‘candisc’ package provides visualizations in a reduced-rank
+canonical discriminant space when there are more than a few response
+variables. **Documentation**:
 [friendly.github.io/heplots](http://friendly.github.io/heplots/)
 
 ### [candisc](https://github.com/friendly/candisc)
@@ -119,12 +120,11 @@ Understanding Statistical Methods Through Elliptical Geometry
 
 <br/>
 <p>
-
 </p>
 
 ### [two way](https://github.com/friendly/twoway)
 
-[<img src='https://raw.githubusercontent.com/friendly/twoway/master/twoway-logo.png' height='120' align='left' style="padding:'20px'">](https://github.com/friendly/twoway)
+[<img src='https://raw.githubusercontent.com/friendly/twoway/master/man/figures/logo.png' height='120' align='left' style="padding:'20px'">](https://github.com/friendly/twoway)
 Carries out analyses of two-way tables with one observation per cell,
 together with graphical displays for an additive fit and a diagnostic
 plot for removable ‘non-additivity’ via a power transformation of the
@@ -199,7 +199,7 @@ in frequency tables. **Documentation**:
 Draws fourfold displays of 2 x 2 (x k) contingency tables as a ‘ggplot2’
 layer, following Friendly (1994)
 <https://datavis.ca/papers/4fold/4fold.pdf> and Friendly and Meyer
-(2016) <doi:10.1201/9781315374413>. Cell frequencies are shown as
+(2016) <doi:10.1201/b19022>. Cell frequencies are shown as
 quarter-circles or squares of proportional area, with confidence rings
 for the odds ratio and shading for the direction and strength of
 association. Stratified tables are shown with ‘ggplot2’ faceting and a
@@ -267,6 +267,23 @@ Science”, in an accessible R format for those who want to use them for
 study or to try to reproduce analyses from the book. **Documentation**:
 [friendly.github.io/CASIdata](https://friendly.github.io/CASIdata/)
 
+### [milestoneR](https://github.com/friendly/milestoneR)
+
+[<img src='https://raw.githubusercontent.com/friendly/milestoneR/master/man/figures/logo.png' height='120' align='left' style="padding:'20px'">](https://github.com/friendly/milestoneR)
+Provides access to the database of the Milestones Project, a collection
+of nearly 300 important events in the history of thematic cartography,
+statistical graphics and data visualization, with their authors,
+references, keywords, images and links, as described in Friendly, Sigal
+and Harnanansingh (2015)
+<https://friendly.github.io/papers/MilestonesProject.pdf>. Functions are
+provided to search the milestones by text, keyword or author; to print
+them as text, ‘HTML’, ‘Markdown’ or ‘BibTeX’; to classify them by
+historical epoch; and to export the database to editable ‘YAML’ files
+and read it back. Vignettes show how to find historical graphs, how to
+visualize the history of data visualization, and a first look at
+interactive plots. **Documentation**:
+[friendly.github.io/milestoneR](https://friendly.github.io/milestoneR/)
+
 ## 🎨 Graphics
 
 ### [ggCheysson](https://github.com/friendly/ggCheysson)
@@ -288,3 +305,16 @@ to print their names in their actual color to give a direct impression
 of the color, like “red” shown in red, or “blue” shown in blue.
 **Documentation**:
 [friendly.github.io/colorize](https://friendly.github.io/colorize/)
+
+### [ggsprings](https://github.com/friendly/ggsprings)
+
+[<img src='https://raw.githubusercontent.com/friendly/ggsprings/master/man/figures/logo.png' height='120' align='left' style="padding:'20px'">](https://github.com/friendly/ggsprings)
+Implements an extension of ‘ggplot2’ which draws springs instead of
+straight lines between pairs of points. Aside from possible artistic
+use, the main impetus for this is to illustrate least squares problems
+by their physical analog: each observation is attached by a spring to a
+fitted point or line, and the stretch of each spring shows the size of
+its residual. Examples include the sample mean, the multivariate
+centroid, linear and non-linear regression, and principal components
+analysis. **Documentation**:
+[friendly.github.io/ggsprings](https://friendly.github.io/ggsprings/)
